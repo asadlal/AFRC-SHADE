@@ -9,7 +9,11 @@ A short overview of AFRC-SHADE, explaining how Augmented Forman-Ricci curvature 
 
 <div align="center">
  
-https://github.com/user-attachments/assets/c1aa85c4-7042-4223-ae1a-35be90c64866
+
+
+https://github.com/user-attachments/assets/54a196b5-2259-4170-a855-0abee2f469ce
+
+
 
 </div>
 
